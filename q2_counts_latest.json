@@ -1,0 +1,483 @@
+{
+  "BIRC": {
+    "q2_total_visits": 267,
+    "q2_screenings_total": 85,
+    "q2_randomizations_total": 6,
+    "q2_pre_screenings_total": 92,
+    "months_2026": {
+      "1": 79,
+      "2": 86,
+      "3": 111,
+      "4": 165,
+      "5": 102
+    },
+    "screenings_by_protocol": {
+      "(MALO) N1T-MC-MALO": 58,
+      "(Astrazeneca) D6973C00001": 9,
+      "(GZPT) J2A-MC-GZPT": 10,
+      "(GB) GB-0895-301": 1,
+      "(GZPR) J2A-MC-GZPR": 2,
+      "(Astrazeneca) D5989C00001": 1,
+      "(Boehringer) 1404-0044": 3,
+      "(Corvus) CPI-818-006": 1
+    },
+    "randomizations_by_protocol": {
+      "(MALO) N1T-MC-MALO": 1,
+      "(Astrazeneca) D6973C00001": 2,
+      "(GZPT) J2A-MC-GZPT": 2,
+      "(Boehringer) 1404-0044": 1
+    },
+    "pre_screenings_by_protocol": {
+      "(Biopharma) NB Pre-screening": 29,
+      "(MALO) N1T-MC-MALO": 51,
+      "(Boehringer) 1404-0044": 3,
+      "(GZPT) J2A-MC-GZPT": 9
+    },
+    "visit_types_seen_q2": {
+      "pre-screening": 92,
+      "follow up": 38,
+      "unscheduled": 7,
+      "randomization": 6,
+      "pre-screening abi*": 2,
+      "screening": 85,
+      "procedure/diagnostic exam*": 36,
+      "end of treatment": 1
+    }
+  },
+  "HRAS": {
+    "q2_total_visits": 41,
+    "q2_screenings_total": 1,
+    "q2_randomizations_total": 0,
+    "q2_pre_screenings_total": 1,
+    "months_2026": {
+      "1": 23,
+      "2": 27,
+      "3": 24,
+      "4": 24,
+      "5": 17
+    },
+    "screenings_by_protocol": {
+      "(GSK) 219240": 1
+    },
+    "randomizations_by_protocol": {},
+    "pre_screenings_by_protocol": {
+      "(Biopharma) NB Pre-screening": 1
+    },
+    "visit_types_seen_q2": {
+      "treatment": 9,
+      "telephone/telemedicine/telehealth": 1,
+      "follow up": 4,
+      "early termination": 1,
+      "screening": 1,
+      "pre-screening": 1
+    }
+  },
+  "TARA": {
+    "q2_total_visits": 39,
+    "q2_screenings_total": 1,
+    "q2_randomizations_total": 0,
+    "q2_pre_screenings_total": 0,
+    "months_2026": {
+      "1": 23,
+      "2": 27,
+      "3": 28,
+      "4": 26,
+      "5": 13
+    },
+    "screenings_by_protocol": {
+      "(Immunovant) IMVT-1402-2801": 1
+    },
+    "randomizations_by_protocol": {},
+    "pre_screenings_by_protocol": {},
+    "visit_types_seen_q2": {
+      "treatment": 17,
+      "screening": 1,
+      "follow up": 1
+    }
+  },
+  "Kingsland Pediatrics": {
+    "q2_total_visits": 44,
+    "q2_screenings_total": 19,
+    "q2_randomizations_total": 0,
+    "q2_pre_screenings_total": 0,
+    "months_2026": {
+      "1": 22,
+      "2": 37,
+      "3": 29,
+      "4": 31,
+      "5": 13
+    },
+    "screenings_by_protocol": {
+      "CS-1607-01": 19
+    },
+    "randomizations_by_protocol": {},
+    "pre_screenings_by_protocol": {},
+    "visit_types_seen_q2": {
+      "screening": 19
+    }
+  },
+  "RC": {
+    "q2_total_visits": 304,
+    "q2_screenings_total": 43,
+    "q2_randomizations_total": 8,
+    "q2_pre_screenings_total": 27,
+    "months_2026": {
+      "1": 266,
+      "2": 194,
+      "3": 195,
+      "4": 178,
+      "5": 126
+    },
+    "screenings_by_protocol": {
+      "(CQCZ) CQCZ484A12201": 17,
+      "(Lilly) J2S-MC-GZMP": 18,
+      "(Bayer) 22923": 1,
+      "(Alnylam) ALN-AGT01-008": 2,
+      "(Amgen) 20250036": 4,
+      "(AstraZeneca) D7960C00015": 1
+    },
+    "randomizations_by_protocol": {
+      "(Novartis) CDII235A12201": 1,
+      "(Alnylam) ALN-AGT01-008": 2,
+      "(Amgen) 20220196": 2,
+      "(CQCZ) CQCZ484A12201": 1,
+      "(Lilly) J2S-MC-GZMP": 2
+    },
+    "pre_screenings_by_protocol": {
+      "(Biopharma) NB Pre-screening": 7,
+      "(Amgen) 20230227": 3,
+      "(AstraZeneca) D7960C00015": 10,
+      "(Alnylam) ALN-AGT01-008": 7
+    },
+    "visit_types_seen_q2": {
+      "follow up": 170,
+      "unscheduled": 16,
+      "telephone/telemedicine/telehealth": 19,
+      "pre-screening": 27,
+      "treatment": 6,
+      "procedure/diagnostic exam": 15,
+      "screening": 43,
+      "randomization": 8
+    }
+  },
+  "McAllen": {
+    "q2_total_visits": 273,
+    "q2_screenings_total": 26,
+    "q2_randomizations_total": 4,
+    "q2_pre_screenings_total": 141,
+    "months_2026": {
+      "1": 109,
+      "2": 157,
+      "3": 180,
+      "4": 181,
+      "5": 92
+    },
+    "screenings_by_protocol": {
+      "(Boehringer) 1404-0044": 8,
+      "(Boehringer) 1404-0064": 3,
+      "(MALO) N1T-MC-MALO": 7,
+      "(AstraZeneca) D7960C00015": 2,
+      "(Phathom) EoE-201": 1,
+      "(Alnylam) ALN-AGT01-008": 2,
+      "(Novo Nordisk) NN9490-8266": 2,
+      "(AstraZeneca) D6973C00001": 1
+    },
+    "randomizations_by_protocol": {
+      "(AstraZeneca) D6973C00001": 1,
+      "(Amgen) 20230050": 1,
+      "(Alnylam) ALN-AGT01-008": 1,
+      "(MALO) N1T-MC-MALO": 1
+    },
+    "pre_screenings_by_protocol": {
+      "(Biopharma) NB Pre-Screening": 83,
+      "(MALO) N1T-MC-MALO": 41,
+      "(Alnylam) ALN-AGT01-008": 12,
+      "(AstraZeneca) D7960C00015": 5
+    },
+    "visit_types_seen_q2": {
+      "diagnostic exam/procedure": 24,
+      "pre-screening": 141,
+      "telephone/telemedicine/telehealth": 13,
+      "follow up": 49,
+      "screening": 26,
+      "randomization": 4,
+      "end of treatment": 4,
+      "unscheduled": 6,
+      "reconsent": 3,
+      "onsite": 2,
+      "treatment": 1
+    }
+  },
+  "Angiocardiac Care of TX": {
+    "q2_total_visits": 57,
+    "q2_screenings_total": 6,
+    "q2_randomizations_total": 1,
+    "q2_pre_screenings_total": 4,
+    "months_2026": {
+      "1": 41,
+      "2": 42,
+      "3": 39,
+      "4": 35,
+      "5": 22
+    },
+    "screenings_by_protocol": {
+      "(AstraZeneca) D7960C00015": 3,
+      "(Alnylam) ALN-AGT01-008": 2,
+      "(Novo Nordisk) EX6018-4915": 1
+    },
+    "randomizations_by_protocol": {
+      "(AstraZeneca) D7960C00015": 1
+    },
+    "pre_screenings_by_protocol": {
+      "(Alnylam) ALN-AGT01-008": 4
+    },
+    "visit_types_seen_q2": {
+      "re-draw labs": 1,
+      "pre-screening": 4,
+      "follow up": 22,
+      "unscheduled": 13,
+      "screening": 6,
+      "treatment": 1,
+      "randomization": 1,
+      "onsite": 1
+    }
+  },
+  "Nova Oncology": {
+    "q2_total_visits": 35,
+    "q2_screenings_total": 0,
+    "q2_randomizations_total": 0,
+    "q2_pre_screenings_total": 0,
+    "months_2026": {
+      "2": 20,
+      "3": 22,
+      "4": 22,
+      "5": 13
+    },
+    "screenings_by_protocol": {},
+    "randomizations_by_protocol": {},
+    "pre_screenings_by_protocol": {},
+    "visit_types_seen_q2": {
+      "cycle 2": 1,
+      "cycle 2(1)": 1,
+      "cycle 3": 1
+    }
+  },
+  "San Antonio": {
+    "q2_total_visits": 0,
+    "q2_screenings_total": 0,
+    "q2_randomizations_total": 0,
+    "q2_pre_screenings_total": 0,
+    "months_2026": {},
+    "screenings_by_protocol": {},
+    "randomizations_by_protocol": {},
+    "pre_screenings_by_protocol": {},
+    "visit_types_seen_q2": {}
+  },
+  "Alabama": {
+    "q2_total_visits": 38,
+    "q2_screenings_total": 0,
+    "q2_randomizations_total": 6,
+    "q2_pre_screenings_total": 0,
+    "months_2026": {
+      "1": 23,
+      "2": 24,
+      "3": 28,
+      "4": 22,
+      "5": 16
+    },
+    "screenings_by_protocol": {},
+    "randomizations_by_protocol": {
+      "(Access Bio) CS-1607-01": 6
+    },
+    "pre_screenings_by_protocol": {},
+    "visit_types_seen_q2": {
+      "randomization": 6
+    }
+  },
+  "Louisiana": {
+    "q2_total_visits": 0,
+    "q2_screenings_total": 0,
+    "q2_randomizations_total": 0,
+    "q2_pre_screenings_total": 0,
+    "months_2026": {},
+    "screenings_by_protocol": {},
+    "randomizations_by_protocol": {},
+    "pre_screenings_by_protocol": {},
+    "visit_types_seen_q2": {}
+  },
+  "Dallas Heart & Vascular": {
+    "q2_total_visits": 92,
+    "q2_screenings_total": 18,
+    "q2_randomizations_total": 8,
+    "q2_pre_screenings_total": 10,
+    "months_2026": {
+      "1": 60,
+      "2": 61,
+      "3": 65,
+      "4": 64,
+      "5": 28
+    },
+    "screenings_by_protocol": {
+      "(Amgen) 20230227": 1,
+      "(Novo Nordisk) EX6018-4915": 2,
+      "(Astrazeneca) D6973C00001": 7,
+      "(Alnylam) ALN-AGT01-008": 7,
+      "(Novartis) CTQJ230A12305B": 1
+    },
+    "randomizations_by_protocol": {
+      "(Alnylam) ALN-AGT01-008": 7,
+      "(Astrazeneca) D6973C00001": 1
+    },
+    "pre_screenings_by_protocol": {
+      "(Alnylam) ALN-AGT01-008": 9,
+      "(Amgen) 20230227": 1
+    },
+    "visit_types_seen_q2": {
+      "follow up": 41,
+      "screening": 18,
+      "unscheduled": 4,
+      "pre-screening": 10,
+      "randomization": 8,
+      "re-draw lab": 1,
+      "run-in": 2,
+      "re-prescreening": 1,
+      "telephone/telehealth": 2
+    }
+  },
+  "Mercy Family Clinic": {
+    "q2_total_visits": 52,
+    "q2_screenings_total": 1,
+    "q2_randomizations_total": 0,
+    "q2_pre_screenings_total": 16,
+    "months_2026": {
+      "1": 30,
+      "2": 35,
+      "3": 37,
+      "4": 33,
+      "5": 19
+    },
+    "screenings_by_protocol": {
+      "(GZLF) J2V-MC-GZLF": 1
+    },
+    "randomizations_by_protocol": {},
+    "pre_screenings_by_protocol": {
+      "(GZLF) J2V-MC-GZLF": 8,
+      "(Biopharma) NB Pre-screening": 7,
+      "(Amgen) 20230227": 1
+    },
+    "visit_types_seen_q2": {
+      "pre-screening": 16,
+      "telephone/telehealth": 8,
+      "follow up": 18,
+      "screening": 1,
+      "unscheduled": 1
+    }
+  },
+  "Los Angeles": {
+    "q2_total_visits": 36,
+    "q2_screenings_total": 7,
+    "q2_randomizations_total": 1,
+    "q2_pre_screenings_total": 0,
+    "months_2026": {
+      "1": 22,
+      "2": 20,
+      "3": 23,
+      "4": 22,
+      "5": 14
+    },
+    "screenings_by_protocol": {
+      "(AstraZeneca) D7960C00015": 4,
+      "(AstraZeneca) D6973C00001": 2,
+      "(Novo Nordisk) EX6018-4915": 1
+    },
+    "randomizations_by_protocol": {
+      "(AstraZeneca) D7960C00015": 1
+    },
+    "pre_screenings_by_protocol": {},
+    "visit_types_seen_q2": {
+      "randomization": 1,
+      "screening": 7,
+      "follow up": 6
+    }
+  },
+  "RPN": {
+    "q2_total_visits": 221,
+    "q2_screenings_total": 33,
+    "q2_randomizations_total": 2,
+    "q2_pre_screenings_total": 25,
+    "months_2026": {
+      "1": 181,
+      "2": 190,
+      "3": 209,
+      "4": 145,
+      "5": 76
+    },
+    "screenings_by_protocol": {
+      "(AstraZeneca) D6973C00001": 3,
+      "(Lilly) N1T-MC-MALO": 10,
+      "(Boehringer) 1404-0044": 6,
+      "(Novo Nordisk) NN1436-8182": 2,
+      "(Phathom) EoE-201": 1,
+      "(GSK) 222714": 3,
+      "(AstraZeneca) D9640C00003": 1,
+      "(Novo Nordisk) NN9490-8293": 5,
+      "(Boehringer) 1404-0064": 1,
+      "(Amgen) 20250036": 1
+    },
+    "randomizations_by_protocol": {
+      "(Boehringer) 1404-0044": 1,
+      "(AstraZeneca) D6973C00001": 1
+    },
+    "pre_screenings_by_protocol": {
+      "(Lilly) N1T-MC-MALO": 9,
+      "(Biopharma) NB Pre-screening": 4,
+      "(Lilly) J2O-MC-EKBG": 11,
+      "(GSK) 222714": 1
+    },
+    "visit_types_seen_q2": {
+      "telephone/telemedicine/telehealth": 33,
+      "follow up": 47,
+      "pre-screening": 25,
+      "treatment": 72,
+      "screening": 33,
+      "end of treatment": 4,
+      "unscheduled": 3,
+      "randomization": 2,
+      "gebt": 1,
+      "re-draw labs": 1
+    }
+  },
+  "Redding": {
+    "q2_total_visits": 111,
+    "q2_screenings_total": 11,
+    "q2_randomizations_total": 10,
+    "q2_pre_screenings_total": 2,
+    "months_2026": {
+      "1": 59,
+      "2": 57,
+      "3": 60,
+      "4": 62,
+      "5": 49
+    },
+    "screenings_by_protocol": {
+      "(Lilly) J2A-MC-GZPR": 2,
+      "(Amgen) 20220196": 9
+    },
+    "randomizations_by_protocol": {
+      "(Amgen) 20220196": 9,
+      "(Arrowhead) AROAPOC3-3006": 1
+    },
+    "pre_screenings_by_protocol": {
+      "(Lilly) J2O-MC-EKBG": 2
+    },
+    "visit_types_seen_q2": {
+      "follow up": 75,
+      "screening": 11,
+      "telephone/telemedicine/telehealth": 9,
+      "unscheduled": 2,
+      "randomization": 10,
+      "end of treatment": 2,
+      "pre-screening": 2
+    }
+  }
+}

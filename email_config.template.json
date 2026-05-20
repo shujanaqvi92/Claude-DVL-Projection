@@ -1,0 +1,13 @@
+{
+  "smtp_user": "shujanaqvi92@gmail.com",
+  "smtp_password": "REPLACE_WITH_16_CHAR_APP_PASSWORD",
+  "recipients": ["shujanaqvi92@gmail.com"],
+  "cc": [],
+  "_notes": [
+    "1. smtp_password: a 16-character Gmail App Password (NOT your normal account password).",
+    "2. Generate one at https://myaccount.google.com/apppasswords — requires 2-Step Verification enabled first.",
+    "3. After saving as email_config.json (without the .template), do NOT commit/share this file.",
+    "4. recipients: list of email addresses that should receive the digest.",
+    "5. cc: list of CC addresses (optional, can be empty)."
+  ]
+}
